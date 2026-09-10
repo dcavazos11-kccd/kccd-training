@@ -20,7 +20,6 @@ const Index = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const section = sections.find(s => s.id === currentSection)!;
-  const allComplete = completedSections.length === sections.length;
 
   const handleCompleteSection = () => {
     if (!completedSections.includes(currentSection)) {
