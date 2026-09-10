@@ -1,5 +1,5 @@
 import { sections } from "@/data/courseData";
-import kccdLogo from "@/assets/kccd-logo.png";
+import kccdSchoolsLogo from "@/assets/kccd-schools-logo.png";
 import { BookOpen, Shield, Users, ClipboardList, Briefcase, Target, Clock, Award, ChevronRight } from "lucide-react";
 
 interface WelcomePageProps {
@@ -17,7 +17,11 @@ const WelcomePage = ({ userName, onStart }: WelcomePageProps) => {
       {/* Hero */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-6 py-12 text-center">
-          <img src={kccdLogo} alt="KCCD" className="h-16 mx-auto mb-6 brightness-0 invert" />
+          <img
+            src={kccdSchoolsLogo}
+            alt="Kern Community College District colleges"
+            className="w-full max-w-3xl h-auto mx-auto mb-6 bg-white rounded-xl p-4 shadow-sm"
+          />
           <h1 className="text-3xl sm:text-4xl font-heading font-extrabold mb-3">
             Welcome, {firstName}! 👋
           </h1>
