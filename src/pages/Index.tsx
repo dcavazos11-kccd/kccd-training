@@ -7,6 +7,7 @@ import MultipleChoiceQuiz from "@/components/MultipleChoiceQuiz";
 import Certificate from "@/components/Certificate";
 import WelcomePage from "@/components/WelcomePage";
 import kccdLogo from "@/assets/kccd-logo.png";
+import kccdSchoolsLogo from "@/assets/kccd-schools-logo.png";
 import { Menu, X } from "lucide-react";
 
 type View = 'welcome' | 'content' | 'quiz' | 'certificate';
@@ -42,8 +43,12 @@ const Index = () => {
   if (!nameSubmitted) {
     return (
       <div className="min-h-screen bg-background flex items-center justify-center p-4">
-        <div className="bg-card rounded-2xl shadow-lg border p-8 max-w-md w-full text-center space-y-6">
-          <img src={kccdLogo} alt="KCCD Logo" className="h-20 mx-auto" />
+        <div className="bg-card rounded-2xl shadow-lg border p-8 max-w-2xl w-full text-center space-y-6">
+          <img
+            src={kccdSchoolsLogo}
+            alt="Kern Community College District colleges"
+            className="w-full h-auto mx-auto"
+          />
           <div>
             <h1 className="text-2xl font-heading font-bold text-foreground">Screening Committee Training</h1>
             <p className="text-muted-foreground mt-2">Kern Community College District</p>
